@@ -9,7 +9,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # Replace with your production domain before deployment
+    allow_origins=["http://localhost:3000", "https://frontend-iota-ashen-gut1g9xmod.vercel.app/"],  # Replace with your production domain before deployment
     allow_methods=["*"],
     allow_headers=["*"],
 )

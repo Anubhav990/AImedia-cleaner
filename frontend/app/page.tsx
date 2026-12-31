@@ -53,7 +53,7 @@ export default function Home() {
     form.append("user_id", "demo-user"); // Replace with the logged-in user's ID later.
 
     try {
-      const res = await fetch("http://localhost:8000/process", { method: "POST", body: form });
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/process`, { method: "POST", body: form });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
         throw new Error(data.detail || `HTTP ${res.status}`);
